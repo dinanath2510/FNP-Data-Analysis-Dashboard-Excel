@@ -19,5 +19,15 @@ To build an interactive Excel dashboard that analyzes FNP sales data and provide
 - Product Popularity by Occasion: Identify which products are most popular during
 specific occasions
 
-- Dashboard Interaction <a href="https://github.com/dinanath2510/Data-Analysis-Excel-Dashboard/blob/main/sales%20excel%20projject%20screenshot.png">View Dashboard</a>
+- Dashboard Interaction <a href="https://github.com/dinanath2510/FNP-Data-Analysis-Dashboard-Excel/blob/main/Sales%20Dashboard1.png">View Dashboard</a>
+
+## Process
+- Data Collection & Cleaning – Cleaned and standardized the FNP sales data using Excel and Power Query.
+- Data Analysis – Used PivotTables and formulas to analyze sales, orders, revenue, and customer trends.
+- Dashboard Creation – Created interactive charts, KPIs, and filters to visualize key insights.
+- Insights & Reporting – Analyzed product, category, occasion, city, and monthly performance for business insights.
+
+## Dashboard 
+
+<img width=" />
 
