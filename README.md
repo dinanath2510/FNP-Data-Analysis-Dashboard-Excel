@@ -29,5 +29,5 @@ specific occasions
 
 ## Dashboard 
 
-<img width=" />
+<img width="<img width="1862" height="753" alt="Sales Dashboard1" src="https://github.com/user-attachments/assets/2ed189bf-c4d2-412a-9d0a-a6a95324d224" />
 
