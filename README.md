@@ -3,7 +3,6 @@ To build an interactive Excel dashboard that analyzes FNP sales data and provide
 
 
 ## Dataset used 
-- <a href= "https://github.com/Ayushi0214/FNP---Excel-Project">Dataset</a>
-
+- <a href= "https://github.com/dinanath2510/FNP-Data-Analysis-Dashboard-Excel/blob/main/sales%20project%20excel1.xlsx">Dataset</a>
 
 
